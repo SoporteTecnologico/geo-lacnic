@@ -1,2 +1,2 @@
-2026-12-31 15:20 UTC
+2027-01-01 15:51 UTC
 https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest
